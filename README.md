@@ -16,11 +16,11 @@ Primary Dataset: "STAR - Counts" (gene expression RNA-seq), n = 589 samples
 
 ## Results
 <img width="537" height="392" alt="Screenshot 2026-12-02 at 1 40 45 AM" src="https://github.com/user-attachments/assets/8fe3169e-1908-40be-9eab-d406633b9841" />  
-Coefficient of Variation
+
 <img width="536" height="442" alt="Screenshot 2026-12-02 at 1 41 06 AM" src="https://github.com/user-attachments/assets/6d2a59bd-b77c-4088-bcbd-a2ebd1847aba" />  
-PCA
+
 <img width="536" height="404" alt="Screenshot 2026-12-02 at 1 41 22 AM" src="https://github.com/user-attachments/assets/18d6197e-dec2-4c03-9749-655eec0c86e2" />  
-Volcano Plot
+
 
 
 

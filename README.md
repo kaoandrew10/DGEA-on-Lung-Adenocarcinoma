@@ -25,7 +25,7 @@ Primary Dataset: "STAR - Counts" (gene expression RNA-seq), n = 589 samples
 
 
 
-#Top 3 genes by adjusted p-value
+**Top 3 genes by adjusted p-value**
 Upregulated: SACK1A, PYCR1, ETV4
 
 - SACK1A intermediary gene in a tumor growth pathway
